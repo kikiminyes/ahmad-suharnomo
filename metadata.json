@@ -1,0 +1,7 @@
+{
+  "name": "OfficeGuard Attendance",
+  "description": "Professional employee attendance system with AI-powered verification, late tracking, and overtime management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
